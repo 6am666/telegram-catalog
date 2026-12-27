@@ -81,6 +81,10 @@ const productOptionConfig = {
   { label: "Green", imageIndex: 0 },
   { label: "Black", imageIndex: 1 },
   { label: "Red", imageIndex: 2 }
+],
+  2: [
+  { label: "Black", imageIndex: 0 },
+  { label: "Red", imageIndex: 1 }
 ]
 
 };
@@ -123,7 +127,7 @@ function sendEmailOrder(order){
 // ================== ТОВАРЫ ==================
 const products = [
 {id:1,name:"Браслет Hearts",price:3500,image:"https://i.pinimg.com/736x/68/93/88/689388730f09c4d0a09023ad3e345313.jpg",category:"Браслеты",description:["Материал изделия:","Хирургическая сталь;","Фурнитура из нержавеющей стали.","","Срок изготовления — до 5 рабочих дней."]},
-{id:2,name:"Колье Gothic Thorns",price:3600,image:"https://i.pinimg.com/736x/05/96/b7/0596b73673809194f7192af932a01545.jpg",category:"Колье",description:["Материал изделия:","Атласная лента;","Хирургическая сталь;","Фурнитура из хирургической и нержавеющей стали.","","Срок изготовления — до 5 рабочих дней."]},
+{id:2,name:"Колье Gothic Thorns",price:3600,image:"https://i.pinimg.com/736x/05/96/b7/0596b73673809194f7192af932a01545.jpg",images:["https://i.pinimg.com/736x/05/96/b7/0596b73673809194f7192af932a01545.jpg","https://i.pinimg.com/736x/25/0d/60/250d603d2fda94cf0cf88ac77dbd02f6.jpg"],category:"Колье",description:["Материал изделия:","Атласная лента;","Хирургическая сталь;","Фурнитура из хирургической и нержавеющей стали.","","Срок изготовления — до 5 рабочих дней."]},
 {id:3,name:"Колье Pierced Chain",price:3000,image:"https://i.pinimg.com/736x/9c/ce/00/9cce00d427ca998a2f8a4f093f19af93.jpg",category:"Колье",description:["Материал изделия:","Нержавеющая сталь;","Фурнитура из хирургической и нержавеющей стали.","","Срок изготовления — до 5 рабочих дней."]},
 {id:4,name:"Колье Starry Sky",price:4000,image:"https://i.pinimg.com/736x/5d/c8/eb/5dc8eb8813c389b66613c9cb3e53d3d1.jpg",category:"Колье",description:["Материал изделия:","Хирургическая сталь;","Фурнитура из хирургической и нержавеющей стали.","","Срок изготовления — до 5 рабочих дней."]},
 {id:5,name:"Кулон Moonlight",price:2000,image:"https://i.pinimg.com/736x/2a/66/35/2a6635331055fe43e7be9fd8fe72373b.jpg",images:["https://i.pinimg.com/736x/2a/66/35/2a6635331055fe43e7be9fd8fe72373b.jpg","https://i.pinimg.com/736x/4b/94/c9/4b94c998ec5f6632c261edc1cbfe157f.jpg","https://i.pinimg.com/736x/1b/7f/2e/1b7f2e031f6224829a90f56e2ab991b2.jpg"],category:"Кулоны",description:["Материал изделия:","Лунная бусина;","Хирургическая сталь;","Фурнитура из нержавеющей стали.","","Срок изготовления — до 5 рабочих дней."]},

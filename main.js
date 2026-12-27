@@ -78,7 +78,7 @@ const productOptionConfig = {
     { label: "Y", imageIndex: 6 }
   ],
   5: [
-  { label: "Green", imageIndex: 0 },
+  { label: "Gray", imageIndex: 0 },
   { label: "Black", imageIndex: 1 },
   { label: "Red", imageIndex: 2 }
 ],

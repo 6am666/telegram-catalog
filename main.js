@@ -54,7 +54,7 @@ const productOptionConfig = {
     { label: "Black", imageIndex: 0 },
     { label: "Red", imageIndex: 1 }
   ],
-  31: [
+  30: [
     { label: "Black", imageIndex: 0 },
     { label: "Red", imageIndex: 1 },
     { label: "Pink", imageIndex: 2 },
